@@ -70,7 +70,7 @@ h1{
     padding-top: 20px; /* This adds a top padding of 20 pixels to the hero section. */
 }
 
-.nea-project{
+.project{
     font-family: "Poppins", sans-serif; /* This sets the font family of the hero text to Arial, with a fallback to sans-serif. */
     color: #c7c7c7; /* This sets the text color of the hero text to a dark gray. */
     padding-top: 20px;
@@ -78,38 +78,17 @@ h1{
     padding-left: 20px; /* This adds a left padding of 20 pixels to the GCSEs section. */
 }
 
-.nea-project h3{
+.project h3{
     padding-top: 10px; /* This adds a top padding of 20 pixels to the GCSEs section. */
 }
 
-.nea-project ul{
+.project ul{
     padding-top: 10px; /* This adds a top padding of 20 pixels to the GCSEs section. */
     padding-left: 30px; /* This adds a left padding of 20 pixels to the GCSEs section. */
 }
 
-.nea-project p{
+.project p{
     padding-top: 10px; /* This adds a top padding of 20 pixels to the GCSEs section. */
-}
-
-.software-engineering-coursework{
-    font-family: "Poppins", sans-serif; /* This sets the font family of the hero text to Arial, with a fallback to sans-serif. */
-    color: #c7c7c7; /* This sets the text color of the hero text to a dark gray. */
-    padding-top: 20px;
-    padding-bottom: 20px; /* This adds a bottom padding of 20 pixels to the GCSEs section. */
-    padding-left: 20px; /* This adds a left padding of 20 pixels to the GCSEs section. */
-}
-
-.software-engineering-coursework h3{
-    padding-top: 10px;
-}
-
-.software-engineering-coursework ul{
-    padding-top: 10px;
-    padding-left: 30px;
-}
-
-.software-engineering-coursework p{
-    padding-top: 10px;
 }
 
 .modal{
